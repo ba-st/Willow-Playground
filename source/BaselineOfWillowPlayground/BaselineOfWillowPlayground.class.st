@@ -31,22 +31,22 @@ BaselineOfWillowPlayground >> projectClass [
 BaselineOfWillowPlayground >> setUpDependencies: spec [
 
   spec
-    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v16' ];
+    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v17' ];
     project: 'Willow-Development' copyFrom: 'Willow' with: [ spec loads: 'Development' ].
   spec
-    baseline: 'WillowBootstrap' with: [ spec repository: 'github://ba-st/Willow-Bootstrap:v15' ];
+    baseline: 'WillowBootstrap' with: [ spec repository: 'github://ba-st/Willow-Bootstrap:v16' ];
     project: 'Willow-Bootstrap-Deployment'
     copyFrom: 'WillowBootstrap'
     with: [ spec loads: 'Deployment' ].
 
   spec
-    baseline: 'WillowSpinKit' with: [ spec repository: 'github://ba-st/Willow-SpinKit:v11' ];
+    baseline: 'WillowSpinKit' with: [ spec repository: 'github://ba-st/Willow-SpinKit:v12' ];
     project: 'Willow-SpinKit-Deployment'
     copyFrom: 'WillowSpinKit'
     with: [ spec loads: 'Deployment' ].
 
   spec
-    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v8' ];
+    baseline: 'Launchpad' with: [ spec repository: 'github://ba-st/Launchpad:v9' ];
     project: 'Launchpad-Deployment' copyFrom: 'Launchpad' with: [ spec loads: 'Deployment' ]
 ]
 
